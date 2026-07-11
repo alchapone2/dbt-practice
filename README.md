@@ -1,10 +1,8 @@
-Welcome to your new dbt project!
+Welcome to my new dbt project!
 
-### Using the starter project
+### What is this about?
 
-Try running the following commands:
-- dbt run
-- dbt test
+This is where all of my dbt-related practice projects will reside. 
 
 
 ### Resources:
