@@ -39,4 +39,5 @@ models:
   dbt_practice:
     # Applies to all files under models/example/
     staging:
+      omega_universal_company:
       +materialized: view
