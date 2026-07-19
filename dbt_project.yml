@@ -41,6 +41,7 @@ models:
     
     omega_universal_company:
       +materialized: table
+    
     staging:
       omega_universal_company:
-      +materialized: view
+        +materialized: view
