@@ -38,6 +38,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   dbt_practice:
     # Applies to all files under models/example/
+    
+    omega_universal_company:
+      +materialized: table
+    
     staging:
       omega_universal_company:
-      +materialized: view
+        +materialized: view
