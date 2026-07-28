@@ -39,7 +39,7 @@ models:
   dbt_practice:
     # Applies to all files under models/example/
     
-    omega_universal_company:
+    intermediate:
       +materialized: table
     
     staging:

@@ -12,7 +12,7 @@ TotalPrice AS total_price,
 TotalCost AS total_cost,
 RegionID AS region_id
 
-FROM `dbt_bnkouendje.Sales_Orders`
+FROM {{ source('omega_universal_company', 'Sales_Orders') }}
 
 )
 

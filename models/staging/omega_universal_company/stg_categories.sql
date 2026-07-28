@@ -4,7 +4,7 @@ SELECT
 string_field_0 AS category_id,
 string_field_1 AS category_name
 
-FROM `dbt_bnkouendje.categories`
+FROM {{ source('omega_universal_company', 'categories') }}
 
 )
 

@@ -1,0 +1,14 @@
+sources:
+  - name: omega_universal_company
+    database: benjamin-analytics-learning 
+    schema: dbt_bnkouendje
+    tables:
+      - name: Customers
+      - name: Sales_Orders
+      - name: Employee_territories
+      - name: Products
+      - name: Employees
+      - name: customer_Contacts
+      - name: categories
+
+  

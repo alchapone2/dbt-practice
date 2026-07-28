@@ -14,7 +14,7 @@ WITH stg_customer_contacts AS(
     string_field_11 AS company_name,
     string_field_12 AS customer_id
 
-    FROM `dbt_bnkouendje.customer_Contacts`
+    FROM {{ source('omega_universal_company', 'customer_Contacts') }}
 )
 
 SELECT * FROM stg_customer_contacts

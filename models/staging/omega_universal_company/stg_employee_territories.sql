@@ -4,7 +4,7 @@ WITH stg_employee_territories AS(
     string_field_0 AS employee_id,
     string_field_1 AS territory_id
 
-    FROM `dbt_bnkouendje.Employee_territories`
+    FROM {{ source('omega_universal_company', 'Employee_territories') }}
 )
 
 SELECT * FROM stg_employee_territories
