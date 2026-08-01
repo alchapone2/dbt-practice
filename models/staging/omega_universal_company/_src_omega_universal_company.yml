@@ -1,3 +1,5 @@
+version: 2
+
 sources:
   - name: omega_universal_company
     database: benjamin-analytics-learning
@@ -21,5 +23,18 @@ sources:
       - name: Employees
       - name: customer_Contacts
       - name: categories
+              
+         
+      
+      
 
-  
+     
+      
+      
+      
+      
+      
+      
+      
+      
+      
