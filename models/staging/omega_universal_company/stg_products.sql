@@ -6,7 +6,7 @@ ProductName AS product_name,
 CategoryID AS category_id,
 Price AS price,
 
-FROM {{ source('omega_universal_company', 'Products') }}
+FROM {{ source('omega_universal_company', 'products') }}
 
 )
 

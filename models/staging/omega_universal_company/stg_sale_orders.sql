@@ -1,4 +1,4 @@
-WITH stg_sale_orders AS(
+WITH stg_sales_orders AS(
 SELECT 
 OrderID AS order_id,
 OrderDate AS order_date,
@@ -12,9 +12,9 @@ TotalPrice AS total_price,
 TotalCost AS total_cost,
 RegionID AS region_id
 
-FROM {{ source('omega_universal_company', 'Sales_Orders') }}
+FROM {{ source('omega_universal_company', 'sales_orders') }}
 
 )
 
 SELECT * 
-FROM stg_sale_orders
+FROM stg_sales_orders

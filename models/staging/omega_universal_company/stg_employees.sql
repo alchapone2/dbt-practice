@@ -13,7 +13,7 @@ RegionID AS region_id,
 Email AS email,
 HireDate AS hire_date
 
-FROM {{ source('omega_universal_company', 'Employees') }}
+FROM {{ source('omega_universal_company', 'employees') }}
 
 )
 

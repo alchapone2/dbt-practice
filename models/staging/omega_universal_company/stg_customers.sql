@@ -6,7 +6,7 @@ WITH stg_customers AS (
     string_field_3 AS country,
     string_field_4 AS regiom
 
-    FROM {{ source('omega_universal_company', 'Customers') }}
+    FROM {{ source('omega_universal_company', 'customers') }}
 )
 
 SELECT * FROM stg_customers

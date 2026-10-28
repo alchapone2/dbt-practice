@@ -16,12 +16,12 @@ sources:
           period: day
 
     tables:
-      - name: Customers
-      - name: Sales_Orders
-      - name: Employee_territories
-      - name: Products
-      - name: Employees
-      - name: customer_Contacts
+      - name: customers
+      - name: sales_orders
+      - name: employee_territories
+      - name: products
+      - name: employees
+      - name: customer_contacts
       - name: categories
               
          
