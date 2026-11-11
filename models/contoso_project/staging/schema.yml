@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: contoso_project
+    database: benjamin-analytics-learning
+    schema: contoso_project
+
+    tables:
+      - name: calendar
+      - name: channel
+      - name: geography
+      - name: product_category
+      - name: product_subcategory
+      - name: product
+      - name: promotion
+      - name: store
