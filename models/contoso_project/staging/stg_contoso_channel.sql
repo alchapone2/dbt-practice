@@ -1,7 +1,7 @@
 WITH stg_contoso_channel AS(
     SELECT 
-    Channel AS channel,
-    ChannelName AS channel_name
+        ChannelKey AS channel_key,
+        ChannelName AS channel_name
 
 
 FROM {{ source('contoso_project', 'channel') }}
