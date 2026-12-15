@@ -4,6 +4,7 @@ SELECT
     DateKey AS date_key,
     ProductKey AS product_key,
     StoreKey AS store_key,
+    GeographyKey AS geography_key,
     ChannelKey AS channel_key,
     PromotionKey AS promotion_key,
     SalesQuantity AS sales_quantity,
@@ -18,3 +19,5 @@ SELECT
     GrossProfit AS total_profit
 
 FROM {{ source('contoso_project', 'sales') }}
+
+
