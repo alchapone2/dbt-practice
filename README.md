@@ -1,13 +1,65 @@
-Welcome to my new dbt project!
+# Analytics Engineering with dbt and Google BigQuery
 
-### What is this about?
+## Project Overview
 
-This is where all of my dbt-related practice projects will reside. 
+This project demonstrates the implementation of analytics
+engineering principles using dbt, SQL and Google BigQuery.
 
+The objective is to transform raw business data into
+structured, reusable and analytics-ready data models
+that support downstream reporting and business analysis.
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [dbt community](https://getdbt.com/community) to learn from other analytics engineers
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## Technologies
+
+- dbt Cloud
+- Google BigQuery
+- SQL
+- YAML
+- GitHub
+
+## Project Objectives
+
+- Transform raw data into analytics-ready datasets.
+- Implement modular and reusable SQL transformations.
+- Apply relational and dimensional data modeling principles.
+- Establish dependencies between data models.
+- Maintain a version-controlled development environment.
+
+## Data Architecture
+
+Raw Data → Staging → Intermediate → Marts
+
+### Staging Layer
+
+Responsible for data cleansing, standardization,
+column renaming and data type transformations.
+
+### Intermediate Layer
+
+Responsible for combining datasets and applying
+reusable business logic.
+
+### Mart Layer
+
+Responsible for creating business-ready data models
+for reporting and analytical consumption.
+
+## Technical Skills Demonstrated
+
+- SQL transformations
+- Relational data modeling
+- Modular SQL development
+- dbt sources and references
+- Model materialization
+- Cloud data warehousing
+- Git version control
+
+## Project Status
+
+Ongoing independent professional development project
+focused on analytics engineering and data transformation.
+
+## Author
+
+Benjamin Nkouendje
+Data & Reporting Analyst
